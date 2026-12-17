@@ -6,7 +6,6 @@ Busco um estágio na área de dados. Gosto de entender como as coisas funcionam 
 
 ---
 
-![](https://github-readme-stats.shion.dev/api?username=Lucker09&theme=nightowl&hide_border=false&include_all_commits=true&count_private=true)
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/v1ih/v1ih/output/github-snake-dark.svg" />
