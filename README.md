@@ -2,7 +2,7 @@
 
 **Estudante de Ciência da Computação | Foco em Dados**
 
-Busco um estágio na área de dados. Gosto de entender como as coisas funcionam por baixo dos panos e de transformar informação em algo que ajude a decidir.
+Busco um estágio na área de dados, desenvolvimento de software, TI e afins. Gosto de entender como as coisas funcionam por baixo dos panos e de transformar informação em algo que ajude a decidir.
 
 ---
 
